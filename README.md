@@ -40,9 +40,9 @@ The following tasks are performed:
 ---
 
 ```sql
-SELECT COUNT(*) FROM retail_sales;
+SELECT COUNT(*) as total_sale FROM retail_sales;
 
-SELECT COUNT(DISTINCT customer_id)
+SELECT COUNT(DISTINCT customer_id) as total_sale
 FROM retail_sales;
 
 SELECT DISTINCT category
